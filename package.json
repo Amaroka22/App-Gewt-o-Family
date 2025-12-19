@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "dev": "cd nossaconta && npm run dev"
+  },
+  "dependencies": {
+    "lucide-react": "^0.562.0"
+  }
+}
